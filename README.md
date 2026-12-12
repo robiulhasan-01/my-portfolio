@@ -1,2 +1,2 @@
 # my-portfolio
-My personal portfolio webste.
+My personal portfolio website.
